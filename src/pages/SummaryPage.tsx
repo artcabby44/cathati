@@ -42,11 +42,15 @@ export function SummaryPage() {
   }) : '';
 
   function handlePrint() {
-    window.print();
+    // A small delay helps prevent bugs on mobile browsers where
+    // synchronous window.print() inside synthetic events can be ignored.
+    setTimeout(() => {
+      window.print();
+    }, 50);
   }
 
   return (
-    <div className="min-h-dvh gradient-bg-light dark:gradient-bg-dark flex flex-col">
+    <div className="min-h-dvh print:min-h-0 print:block gradient-bg-light dark:gradient-bg-dark flex flex-col">
       {/* ── Top bar ── */}
       <header className="sticky top-0 z-40 no-print">
         <div className="max-w-2xl mx-auto px-4 py-3 flex items-center gap-3">
@@ -79,7 +83,7 @@ export function SummaryPage() {
         </div>
       </header>
 
-      <main className="flex-1 max-w-2xl mx-auto w-full px-4 py-8">
+      <main className="flex-1 print:block max-w-2xl mx-auto w-full px-4 py-8">
         {/* ── Print header (only visible when printing) ── */}
         <div className="hidden print:block print-card rounded-2xl p-6 mb-6 text-center">
           <h1 className="text-2xl font-bold">🐱 CatHati — Bill Summary</h1>

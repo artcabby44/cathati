@@ -207,6 +207,21 @@ body {
 ══════════════════════════════════════════════ */
 
 @media print {
+  /* Force light mode variables during print so dark mode doesn't print white text on white paper */
+  :root, .dark {
+    --bg-base:     hsl(240 20% 97%);
+    --bg-subtle:   hsl(240 15% 94%);
+    --bg-card:     rgba(255, 255, 255, 0.72);
+    --bg-modal:    rgba(255, 255, 255, 0.92);
+    --bg-glass:    rgba(255, 255, 255, 0.55);
+    --bg-overlay:  rgba(20, 18, 40, 0.4);
+
+    --text-primary:   hsl(240 20% 12%);
+    --text-secondary: hsl(240 10% 40%);
+    --text-muted:     hsl(240 8% 60%);
+    --text-inverse:   hsl(0 0% 100%);
+  }
+
   .no-print { display: none !important; }
 
   body {
