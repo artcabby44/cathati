@@ -179,7 +179,7 @@ export function WelcomePage() {
 
           {/* ── Footer note ── */}
           <motion.p variants={item} className="text-xs text-[var(--text-muted)] text-center">
-            100% private — nothing leaves your browser 🔒
+            100% private — nothing leaves your browser 🔒 Developed by: Logic Yard -Devjames
           </motion.p>
         </motion.div>
       </main>

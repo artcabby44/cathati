@@ -203,7 +203,7 @@ function HatiSvg({ size, variant }: { size: number; variant: HatiProps['variant'
 // ── Hati with standard messages ───────────────────────────────────────────────
 
 export const HATI_MESSAGES = {
-  welcome:   "Hi! I'm your CatHati buddy, created and maintained by James. Let's split bills the easy way! 🐱💸",
+  welcome:   "Hi! I'm your CatHati buddy. Let's split bills the easy way! 🐱💸",
   empty:     'No bills yet! Add an expense to get started.',
   success:   'Purrfect! Everyone is settled! 🎉',
   calculating: "Let me do the math... 🔢",
